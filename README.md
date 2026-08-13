@@ -54,9 +54,9 @@ I am a highly motivated engineering student with strong hands-on experience in E
 | **[Neural Network Based Diabetes Prediction](https://github.com/BRaj36001k/Neural_Network_Based-Diabetes_Prediction-)** | A Python-based neural network model designed for predicting diabetes. | `Python`, `Machine Learning` |
 | **[LineFollowing-Sensor](https://github.com/BRaj36001k/LineFollowing-Sensor)** | Hardware implementation and design of a line-following sensor mechanism. | `Hardware`, `Sensors` |
 | **[AC-Clamp Meter](https://github.com/BRaj36001k/AC-Clamp_Meter)** | Design and implementation of an AC clamp meter for electrical measurements. | `Hardware`, `Sensors` |
-| **LoRa Tracking System** *(Ongoing)* | GPS-based people and vehicle tracking utilizing the LoRa protocol for offline, long-range communication. | `Embedded C`, `LoRa`, `GPS`, `Microcontrollers` |
-| **Hand Gesture Glove** | Gesture-based communication glove using flex sensors enabling speech-impaired individuals to communicate. | `Arduino`, `Flex Sensors`, `TTS Module` |
+| **[Hand Gesture Glove](https://github.com/BRaj36001k/Hand-Gesture-Glove)** | Gesture-based communication glove using flex sensors enabling speech-impaired individuals to communicate. | `Arduino`, `Flex Sensors`, `TTS Module` |
 | **Li-Fi Data Transfer** | Wireless optical communication system for short-range data transfer using light modulation instead of RF. | `Arduino`, `ESP Module`, `Photodiode`, `LED` |
+| **LoRa Tracking System** *(Ongoing)* | GPS-based people and vehicle tracking utilizing the LoRa protocol for offline, long-range communication. | `Embedded C`, `LoRa`, `GPS`, `Microcontrollers` |
 
 ---
 
