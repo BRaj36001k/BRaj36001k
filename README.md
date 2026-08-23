@@ -1,4 +1,4 @@
-# Hey there, I'm Bharathraj K! 👋
+# Hey there, I'm Bharathraj K!👋
 
 ### ⚡ Electrical & Electronics Engineering Student | Embedded Systems & IoT Developer
 
