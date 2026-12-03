@@ -55,6 +55,7 @@ I am a highly motivated engineering student with strong hands-on experience in E
 | **[LineFollowing-Sensor](https://github.com/BRaj36001k/LineFollowing-Sensor)** | Hardware implementation and design of a line-following sensor mechanism. | `Hardware`, `Sensors` |
 | **[AC-Clamp Meter](https://github.com/BRaj36001k/AC-Clamp_Meter)** | Design and implementation of an AC clamp meter for electrical measurements. | `Hardware`, `Sensors` |
 | **[Hand Gesture Glove](https://github.com/BRaj36001k/Hand-Gesture-Glove)** | Gesture-based communication glove using flex sensors enabling speech-impaired individuals to communicate. | `Arduino`, `Flex Sensors`, `TTS Module` |
+| **[ESP_env_monitor](https://github.com/BRaj36001k/ESP_env_monitor)** | Custom KiCad 10 PCB for an ESP32-based environmental monitor that tracks real-time temperature and humidity wirelessly. | `ESP32`, `KiCad`, `PCB Design`, `Sensors` |
 | **Li-Fi Data Transfer** | Wireless optical communication system for short-range data transfer using light modulation instead of RF. | `Arduino`, `ESP Module`, `Photodiode`, `LED` |
 | **LoRa Tracking System** *(Ongoing)* | GPS-based people and vehicle tracking utilizing the LoRa protocol for offline, long-range communication. | `Embedded C`, `LoRa`, `GPS`, `Microcontrollers` |
 
